@@ -1,0 +1,9 @@
+# Core ML libraries
+transformers==4.44.2
+datasets==3.0.2
+torch>=2.2.0
+pandas>=2.1.0
+
+# Utilities
+tqdm
+numpy
